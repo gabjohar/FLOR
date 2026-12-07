@@ -35,5 +35,5 @@ Developed with the help of AI coding tools.
 
 ## License
 
-MIT for the code. *Four Quartets* remains in copyright; the passage in
+MIT for the code. *Four Quartets* remains in copyright. The passage in
 `source_texts/` is quoted for research purposes only.
