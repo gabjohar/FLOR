@@ -6,9 +6,6 @@ The pieces are generated in Python with
 [TransformerLens](https://github.com/TransformerLensOrg/TransformerLens) and
 drawn by a pen plotter.
 
-Gabrielle Benabdallah, 2026. 
-Developed with the help of AI coding tools.
-
 ![The Cloud of Unknowing: GPT-2 small's reading of "The Dry Salvages" by T.S. Eliot](specimens/cloud-of-unknowing/cloud-of-unknowing.png)
 
 ## The Cloud of Unknowing
@@ -31,6 +28,10 @@ python scripts/make_cloud_of_unknowing.py --name dry_salvages_v-occupation --ref
 
 The first run downloads GPT-2 small.
 
+
+## Attribution
+Gabrielle Benabdallah, 2026. 
+Developed with the help of AI coding tools.
 
 ## License
 
