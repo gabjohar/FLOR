@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1"
+     width="100mm" height="100mm" viewBox="0 0 100 100">
+  <!-- Scale calibration for the tiny plotter.
+       Same document conventions as cloud-descent-rank1-partial-test-2.svg:
+       100x100 mm, viewBox 0 0 100 100, so 1 user unit = 1 mm.
+       Plot this, then measure the drawn lines with a rule. -->
+
+  <!-- Horizontal ruler: 80 mm long, from x=10 to x=90 at y=20 -->
+  <polyline points="10,20 90,20" fill="none" stroke="#000" stroke-width="0.25"/>
+  <!-- ticks every 10 mm, 3 mm tall -->
+  <polyline points="10,20 10,23" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="20,20 20,23" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="30,20 30,23" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="40,20 40,23" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="50,20 50,23" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="60,20 60,23" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="70,20 70,23" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="80,20 80,23" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="90,20 90,23" fill="none" stroke="#000" stroke-width="0.25"/>
+
+  <!-- Vertical ruler: 60 mm long, from y=20 to y=80 at x=10 -->
+  <polyline points="10,20 10,80" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="10,30 13,30" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="10,40 13,40" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="10,50 13,50" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="10,60 13,60" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="10,70 13,70" fill="none" stroke="#000" stroke-width="0.25"/>
+  <polyline points="10,80 13,80" fill="none" stroke="#000" stroke-width="0.25"/>
+
+  <!-- A 40 mm square, to check X and Y agree with each other -->
+  <polyline points="40,40 80,40 80,80 40,80 40,40" fill="none" stroke="#000" stroke-width="0.25"/>
+
+  <!-- A diagonal across that square: 40*sqrt(2) = 56.57 mm.
+       If CoreXY scaling is wrong, the diagonal misreads differently
+       from the sides - that separates a kinematics error from a plain
+       scale error. -->
+  <polyline points="40,40 80,80" fill="none" stroke="#000" stroke-width="0.25"/>
+</svg>

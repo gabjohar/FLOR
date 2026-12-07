@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "florilegia"
+version = "0.0.1"
+description = "A concrete poetry anthology of LLM internals, inscribed by pen plotter."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+dependencies = [
+    "transformer-lens>=2.0",
+    "torch>=2.0",
+    "numpy>=1.24",
+    "scikit-learn>=1.3",
+    "svgwrite>=1.4",
+    "vpype>=1.14",
+]
+
+[project.optional-dependencies]
+lineus = ["lineus"]
+dev = ["pytest", "ruff"]
+notebooks = ["jupyterlab", "jupytext"]
+
+[tool.setuptools.packages.find]
+include = ["florilegia*"]

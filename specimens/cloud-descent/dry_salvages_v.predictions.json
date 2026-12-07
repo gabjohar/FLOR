@@ -1,0 +1,3187 @@
+[
+  {
+    "token_index": 108,
+    "text": "The",
+    "leading_space": false,
+    "line": 0,
+    "actual": {
+      "token_id": 464,
+      "probability": 0.10497234761714935,
+      "rank": 2
+    },
+    "candidates": [
+      {
+        "text": "And",
+        "token_id": 1870,
+        "probability": 0.12193135172128677,
+        "rank": 1
+      },
+      {
+        "text": "The",
+        "token_id": 464,
+        "probability": 0.10497234761714935,
+        "rank": 2
+      },
+      {
+        "text": "A",
+        "token_id": 32,
+        "probability": 0.0450274758040905,
+        "rank": 3
+      },
+      {
+        "text": "But",
+        "token_id": 1537,
+        "probability": 0.03843867406249046,
+        "rank": 4
+      },
+      {
+        "text": "That",
+        "token_id": 2504,
+        "probability": 0.032955121248960495,
+        "rank": 5
+      },
+      {
+        "text": "In",
+        "token_id": 818,
+        "probability": 0.026796363294124603,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 109,
+    "text": "wild",
+    "leading_space": true,
+    "line": 0,
+    "actual": {
+      "token_id": 4295,
+      "probability": 0.00030753834289498627,
+      "rank": 504
+    },
+    "candidates": [
+      {
+        "text": "moment",
+        "token_id": 2589,
+        "probability": 0.07840597629547119,
+        "rank": 1
+      },
+      {
+        "text": "time",
+        "token_id": 640,
+        "probability": 0.013826772570610046,
+        "rank": 2
+      },
+      {
+        "text": "fleeting",
+        "token_id": 42738,
+        "probability": 0.008750551380217075,
+        "rank": 3
+      },
+      {
+        "text": "light",
+        "token_id": 1657,
+        "probability": 0.006743375211954117,
+        "rank": 4
+      },
+      {
+        "text": "one",
+        "token_id": 530,
+        "probability": 0.006360105704516172,
+        "rank": 5
+      },
+      {
+        "text": "last",
+        "token_id": 938,
+        "probability": 0.005895508453249931,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 110,
+    "text": "thy",
+    "leading_space": true,
+    "line": 0,
+    "actual": {
+      "token_id": 11906,
+      "probability": 7.46315490687266e-05,
+      "rank": 1583
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.06344861537218094,
+        "rank": 1
+      },
+      {
+        "text": "ness",
+        "token_id": 1108,
+        "probability": 0.060506440699100494,
+        "rank": 2
+      },
+      {
+        "text": "est",
+        "token_id": 395,
+        "probability": 0.052543845027685165,
+        "rank": 3
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.03531231731176376,
+        "rank": 4
+      },
+      {
+        "text": "moment",
+        "token_id": 2589,
+        "probability": 0.0237166378647089,
+        "rank": 5
+      },
+      {
+        "text": "er",
+        "token_id": 263,
+        "probability": 0.02024586871266365,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 111,
+    "text": "me",
+    "leading_space": false,
+    "line": 0,
+    "actual": {
+      "token_id": 1326,
+      "probability": 0.7981907725334167,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "me",
+        "token_id": 1326,
+        "probability": 0.7981907725334167,
+        "rank": 1
+      },
+      {
+        "text": "ming",
+        "token_id": 2229,
+        "probability": 0.014245281927287579,
+        "rank": 2
+      },
+      {
+        "text": "mes",
+        "token_id": 6880,
+        "probability": 0.013443822041153908,
+        "rank": 3
+      },
+      {
+        "text": "ng",
+        "token_id": 782,
+        "probability": 0.0054283360950648785,
+        "rank": 4
+      },
+      {
+        "text": "m",
+        "token_id": 76,
+        "probability": 0.004895947873592377,
+        "rank": 5
+      },
+      {
+        "text": "r",
+        "token_id": 81,
+        "probability": 0.004856531508266926,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 112,
+    "text": "unseen",
+    "leading_space": true,
+    "line": 0,
+    "actual": {
+      "token_id": 29587,
+      "probability": 0.00015862105647101998,
+      "rank": 373
+    },
+    "candidates": [
+      {
+        "text": "of",
+        "token_id": 286,
+        "probability": 0.24395084381103516,
+        "rank": 1
+      },
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.20738856494426727,
+        "rank": 2
+      },
+      {
+        "text": "that",
+        "token_id": 326,
+        "probability": 0.044390369206666946,
+        "rank": 3
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.03159450739622116,
+        "rank": 4
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.03046715445816517,
+        "rank": 5
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.03005233034491539,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 113,
+    "text": ",",
+    "leading_space": false,
+    "line": 0,
+    "actual": {
+      "token_id": 11,
+      "probability": 0.38237398862838745,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.38237398862838745,
+        "rank": 1
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.09592902660369873,
+        "rank": 2
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.09306000918149948,
+        "rank": 3
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.04449399933218956,
+        "rank": 4
+      },
+      {
+        "text": "by",
+        "token_id": 416,
+        "probability": 0.040854137390851974,
+        "rank": 5
+      },
+      {
+        "text": "to",
+        "token_id": 284,
+        "probability": 0.025194240733981133,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 114,
+    "text": "or",
+    "leading_space": true,
+    "line": 0,
+    "actual": {
+      "token_id": 393,
+      "probability": 0.00935338158160448,
+      "rank": 7
+    },
+    "candidates": [
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.3369273245334625,
+        "rank": 1
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.0518304668366909,
+        "rank": 2
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.042492546141147614,
+        "rank": 3
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.019952451810240746,
+        "rank": 4
+      },
+      {
+        "text": "a",
+        "token_id": 257,
+        "probability": 0.018485305830836296,
+        "rank": 5
+      },
+      {
+        "text": "but",
+        "token_id": 475,
+        "probability": 0.011062550358474255,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 115,
+    "text": "the",
+    "leading_space": true,
+    "line": 0,
+    "actual": {
+      "token_id": 262,
+      "probability": 0.41868364810943604,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.41868364810943604,
+        "rank": 1
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.029298894107341766,
+        "rank": 2
+      },
+      {
+        "text": "a",
+        "token_id": 257,
+        "probability": 0.02017802931368351,
+        "rank": 3
+      },
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.015005309134721756,
+        "rank": 4
+      },
+      {
+        "text": "hidden",
+        "token_id": 7104,
+        "probability": 0.009343418292701244,
+        "rank": 5
+      },
+      {
+        "text": "forgotten",
+        "token_id": 11564,
+        "probability": 0.007321999408304691,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 116,
+    "text": "winter",
+    "leading_space": true,
+    "line": 0,
+    "actual": {
+      "token_id": 7374,
+      "probability": 0.00024350816966034472,
+      "rank": 808
+    },
+    "candidates": [
+      {
+        "text": "wild",
+        "token_id": 4295,
+        "probability": 0.014381520450115204,
+        "rank": 1
+      },
+      {
+        "text": "dark",
+        "token_id": 3223,
+        "probability": 0.008099610917270184,
+        "rank": 2
+      },
+      {
+        "text": "light",
+        "token_id": 1657,
+        "probability": 0.006824531126767397,
+        "rank": 3
+      },
+      {
+        "text": "un",
+        "token_id": 555,
+        "probability": 0.005621608346700668,
+        "rank": 4
+      },
+      {
+        "text": "shadow",
+        "token_id": 9082,
+        "probability": 0.004651644732803106,
+        "rank": 5
+      },
+      {
+        "text": "wind",
+        "token_id": 2344,
+        "probability": 0.00425846129655838,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 117,
+    "text": "lightning",
+    "leading_space": true,
+    "line": 0,
+    "actual": {
+      "token_id": 14357,
+      "probability": 0.0006719978409819305,
+      "rank": 175
+    },
+    "candidates": [
+      {
+        "text": "'s",
+        "token_id": 338,
+        "probability": 0.11151327192783356,
+        "rank": 1
+      },
+      {
+        "text": "wind",
+        "token_id": 2344,
+        "probability": 0.047789316624403,
+        "rank": 2
+      },
+      {
+        "text": "breeze",
+        "token_id": 28633,
+        "probability": 0.028772901743650436,
+        "rank": 3
+      },
+      {
+        "text": "storm",
+        "token_id": 6388,
+        "probability": 0.028701096773147583,
+        "rank": 4
+      },
+      {
+        "text": "-",
+        "token_id": 12,
+        "probability": 0.02373061515390873,
+        "rank": 5
+      },
+      {
+        "text": "of",
+        "token_id": 286,
+        "probability": 0.018531562760472298,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 119,
+    "text": "Or",
+    "leading_space": false,
+    "line": 1,
+    "actual": {
+      "token_id": 5574,
+      "probability": 0.020499488338828087,
+      "rank": 8
+    },
+    "candidates": [
+      {
+        "text": "And",
+        "token_id": 1870,
+        "probability": 0.07298733294010162,
+        "rank": 1
+      },
+      {
+        "text": "In",
+        "token_id": 818,
+        "probability": 0.07206783443689346,
+        "rank": 2
+      },
+      {
+        "text": "That",
+        "token_id": 2504,
+        "probability": 0.04733477905392647,
+        "rank": 3
+      },
+      {
+        "text": "The",
+        "token_id": 464,
+        "probability": 0.03323804959654808,
+        "rank": 4
+      },
+      {
+        "text": "Of",
+        "token_id": 5189,
+        "probability": 0.02715352177619934,
+        "rank": 5
+      },
+      {
+        "text": "To",
+        "token_id": 2514,
+        "probability": 0.027006113901734352,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 120,
+    "text": "the",
+    "leading_space": true,
+    "line": 1,
+    "actual": {
+      "token_id": 262,
+      "probability": 0.3778195381164551,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.3778195381164551,
+        "rank": 1
+      },
+      {
+        "text": "a",
+        "token_id": 257,
+        "probability": 0.035807326436042786,
+        "rank": 2
+      },
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.02656666561961174,
+        "rank": 3
+      },
+      {
+        "text": "of",
+        "token_id": 286,
+        "probability": 0.012869682163000107,
+        "rank": 4
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.012235318310558796,
+        "rank": 5
+      },
+      {
+        "text": "even",
+        "token_id": 772,
+        "probability": 0.011090032756328583,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 121,
+    "text": "waterfall",
+    "leading_space": true,
+    "line": 1,
+    "actual": {
+      "token_id": 42467,
+      "probability": 0.0004461978387553245,
+      "rank": 355
+    },
+    "candidates": [
+      {
+        "text": "cold",
+        "token_id": 4692,
+        "probability": 0.013249202631413937,
+        "rank": 1
+      },
+      {
+        "text": "moon",
+        "token_id": 8824,
+        "probability": 0.01238333247601986,
+        "rank": 2
+      },
+      {
+        "text": "sun",
+        "token_id": 4252,
+        "probability": 0.012323367409408092,
+        "rank": 3
+      },
+      {
+        "text": "storm",
+        "token_id": 6388,
+        "probability": 0.011258219368755817,
+        "rank": 4
+      },
+      {
+        "text": "summer",
+        "token_id": 3931,
+        "probability": 0.010987096466124058,
+        "rank": 5
+      },
+      {
+        "text": "snow",
+        "token_id": 6729,
+        "probability": 0.010479013435542583,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 122,
+    "text": ",",
+    "leading_space": false,
+    "line": 1,
+    "actual": {
+      "token_id": 11,
+      "probability": 0.15881887078285217,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.15881887078285217,
+        "rank": 1
+      },
+      {
+        "text": "of",
+        "token_id": 286,
+        "probability": 0.06342636048793793,
+        "rank": 2
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.049911417067050934,
+        "rank": 3
+      },
+      {
+        "text": "that",
+        "token_id": 326,
+        "probability": 0.04738149046897888,
+        "rank": 4
+      },
+      {
+        "text": "'s",
+        "token_id": 338,
+        "probability": 0.026103559881448746,
+        "rank": 5
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.019596826285123825,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 123,
+    "text": "or",
+    "leading_space": true,
+    "line": 1,
+    "actual": {
+      "token_id": 393,
+      "probability": 0.35996025800704956,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "or",
+        "token_id": 393,
+        "probability": 0.35996025800704956,
+        "rank": 1
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.2223459631204605,
+        "rank": 2
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.03093087114393711,
+        "rank": 3
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.017261521890759468,
+        "rank": 4
+      },
+      {
+        "text": "a",
+        "token_id": 257,
+        "probability": 0.011870268732309341,
+        "rank": 5
+      },
+      {
+        "text": "but",
+        "token_id": 475,
+        "probability": 0.010740792378783226,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 124,
+    "text": "music",
+    "leading_space": true,
+    "line": 1,
+    "actual": {
+      "token_id": 2647,
+      "probability": 6.760484393453225e-05,
+      "rank": 348
+    },
+    "candidates": [
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.7804830074310303,
+        "rank": 1
+      },
+      {
+        "text": "a",
+        "token_id": 257,
+        "probability": 0.015023328363895416,
+        "rank": 2
+      },
+      {
+        "text": "even",
+        "token_id": 772,
+        "probability": 0.012201339937746525,
+        "rank": 3
+      },
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.004710185807198286,
+        "rank": 4
+      },
+      {
+        "text": "whatever",
+        "token_id": 4232,
+        "probability": 0.004678030032664537,
+        "rank": 5
+      },
+      {
+        "text": "that",
+        "token_id": 326,
+        "probability": 0.0044771344400942326,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 125,
+    "text": "heard",
+    "leading_space": true,
+    "line": 1,
+    "actual": {
+      "token_id": 2982,
+      "probability": 0.005408712662756443,
+      "rank": 17
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.22064706683158875,
+        "rank": 1
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.05338035151362419,
+        "rank": 2
+      },
+      {
+        "text": "that",
+        "token_id": 326,
+        "probability": 0.04990122467279434,
+        "rank": 3
+      },
+      {
+        "text": "or",
+        "token_id": 393,
+        "probability": 0.0413174070417881,
+        "rank": 4
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.03305991366505623,
+        "rank": 5
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.024939563125371933,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 126,
+    "text": "so",
+    "leading_space": true,
+    "line": 1,
+    "actual": {
+      "token_id": 523,
+      "probability": 0.002464497461915016,
+      "rank": 45
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.1817086935043335,
+        "rank": 1
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.11631407588720322,
+        "rank": 2
+      },
+      {
+        "text": "by",
+        "token_id": 416,
+        "probability": 0.06235220283269882,
+        "rank": 3
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.06061737984418869,
+        "rank": 4
+      },
+      {
+        "text": "from",
+        "token_id": 422,
+        "probability": 0.053682006895542145,
+        "rank": 5
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.03673994168639183,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 127,
+    "text": "deeply",
+    "leading_space": true,
+    "line": 1,
+    "actual": {
+      "token_id": 7744,
+      "probability": 0.001027778023853898,
+      "rank": 95
+    },
+    "candidates": [
+      {
+        "text": "far",
+        "token_id": 1290,
+        "probability": 0.20906592905521393,
+        "rank": 1
+      },
+      {
+        "text": "long",
+        "token_id": 890,
+        "probability": 0.07370144128799438,
+        "rank": 2
+      },
+      {
+        "text": "distant",
+        "token_id": 12899,
+        "probability": 0.05946928262710571,
+        "rank": 3
+      },
+      {
+        "text": "loud",
+        "token_id": 7812,
+        "probability": 0.032061390578746796,
+        "rank": 4
+      },
+      {
+        "text": "often",
+        "token_id": 1690,
+        "probability": 0.028549568727612495,
+        "rank": 5
+      },
+      {
+        "text": "close",
+        "token_id": 1969,
+        "probability": 0.021210776641964912,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 129,
+    "text": "That",
+    "leading_space": false,
+    "line": 2,
+    "actual": {
+      "token_id": 2504,
+      "probability": 0.13796471059322357,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "That",
+        "token_id": 2504,
+        "probability": 0.13796471059322357,
+        "rank": 1
+      },
+      {
+        "text": "In",
+        "token_id": 818,
+        "probability": 0.13749894499778748,
+        "rank": 2
+      },
+      {
+        "text": "And",
+        "token_id": 1870,
+        "probability": 0.08988157659769058,
+        "rank": 3
+      },
+      {
+        "text": "The",
+        "token_id": 464,
+        "probability": 0.026283757761120796,
+        "rank": 4
+      },
+      {
+        "text": "By",
+        "token_id": 3886,
+        "probability": 0.024510841816663742,
+        "rank": 5
+      },
+      {
+        "text": "Or",
+        "token_id": 5574,
+        "probability": 0.02365219220519066,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 130,
+    "text": "it",
+    "leading_space": true,
+    "line": 2,
+    "actual": {
+      "token_id": 340,
+      "probability": 0.13148190081119537,
+      "rank": 2
+    },
+    "candidates": [
+      {
+        "text": "we",
+        "token_id": 356,
+        "probability": 0.14582659304141998,
+        "rank": 1
+      },
+      {
+        "text": "it",
+        "token_id": 340,
+        "probability": 0.13148190081119537,
+        "rank": 2
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.0908229723572731,
+        "rank": 3
+      },
+      {
+        "text": "you",
+        "token_id": 345,
+        "probability": 0.052284225821495056,
+        "rank": 4
+      },
+      {
+        "text": "our",
+        "token_id": 674,
+        "probability": 0.025134259834885597,
+        "rank": 5
+      },
+      {
+        "text": "no",
+        "token_id": 645,
+        "probability": 0.02430211380124092,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 131,
+    "text": "is",
+    "leading_space": true,
+    "line": 2,
+    "actual": {
+      "token_id": 318,
+      "probability": 0.07709527015686035,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "is",
+        "token_id": 318,
+        "probability": 0.07709527015686035,
+        "rank": 1
+      },
+      {
+        "text": "'s",
+        "token_id": 338,
+        "probability": 0.04768518730998039,
+        "rank": 2
+      },
+      {
+        "text": "seems",
+        "token_id": 2331,
+        "probability": 0.029558921232819557,
+        "rank": 3
+      },
+      {
+        "text": "becomes",
+        "token_id": 4329,
+        "probability": 0.02260897308588028,
+        "rank": 4
+      },
+      {
+        "text": "can",
+        "token_id": 460,
+        "probability": 0.017181294038891792,
+        "rank": 5
+      },
+      {
+        "text": "would",
+        "token_id": 561,
+        "probability": 0.016231916844844818,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 132,
+    "text": "not",
+    "leading_space": true,
+    "line": 2,
+    "actual": {
+      "token_id": 407,
+      "probability": 0.03310565650463104,
+      "rank": 4
+    },
+    "candidates": [
+      {
+        "text": "hard",
+        "token_id": 1327,
+        "probability": 0.05316264554858208,
+        "rank": 1
+      },
+      {
+        "text": "a",
+        "token_id": 257,
+        "probability": 0.04351291060447693,
+        "rank": 2
+      },
+      {
+        "text": "impossible",
+        "token_id": 5340,
+        "probability": 0.03785770758986473,
+        "rank": 3
+      },
+      {
+        "text": "not",
+        "token_id": 407,
+        "probability": 0.03310565650463104,
+        "rank": 4
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.027568243443965912,
+        "rank": 5
+      },
+      {
+        "text": "almost",
+        "token_id": 2048,
+        "probability": 0.02627192810177803,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 133,
+    "text": "heard",
+    "leading_space": true,
+    "line": 2,
+    "actual": {
+      "token_id": 2982,
+      "probability": 0.023297613486647606,
+      "rank": 6
+    },
+    "candidates": [
+      {
+        "text": "possible",
+        "token_id": 1744,
+        "probability": 0.04870670661330223,
+        "rank": 1
+      },
+      {
+        "text": "a",
+        "token_id": 257,
+        "probability": 0.04442534223198891,
+        "rank": 2
+      },
+      {
+        "text": "even",
+        "token_id": 772,
+        "probability": 0.043711401522159576,
+        "rank": 3
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.033651452511548996,
+        "rank": 4
+      },
+      {
+        "text": "worth",
+        "token_id": 2861,
+        "probability": 0.029682831838726997,
+        "rank": 5
+      },
+      {
+        "text": "heard",
+        "token_id": 2982,
+        "probability": 0.023297613486647606,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 134,
+    "text": "at",
+    "leading_space": true,
+    "line": 2,
+    "actual": {
+      "token_id": 379,
+      "probability": 0.0552305169403553,
+      "rank": 6
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.1400124728679657,
+        "rank": 1
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.07696674019098282,
+        "rank": 2
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.07031498849391937,
+        "rank": 3
+      },
+      {
+        "text": "by",
+        "token_id": 416,
+        "probability": 0.06503135710954666,
+        "rank": 4
+      },
+      {
+        "text": "but",
+        "token_id": 475,
+        "probability": 0.06462621688842773,
+        "rank": 5
+      },
+      {
+        "text": "at",
+        "token_id": 379,
+        "probability": 0.0552305169403553,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 135,
+    "text": "all",
+    "leading_space": true,
+    "line": 2,
+    "actual": {
+      "token_id": 477,
+      "probability": 0.8696984648704529,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "all",
+        "token_id": 477,
+        "probability": 0.8696984648704529,
+        "rank": 1
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.031379252672195435,
+        "rank": 2
+      },
+      {
+        "text": "home",
+        "token_id": 1363,
+        "probability": 0.013252884149551392,
+        "rank": 3
+      },
+      {
+        "text": "first",
+        "token_id": 717,
+        "probability": 0.010366814211010933,
+        "rank": 4
+      },
+      {
+        "text": "any",
+        "token_id": 597,
+        "probability": 0.008598431944847107,
+        "rank": 5
+      },
+      {
+        "text": "night",
+        "token_id": 1755,
+        "probability": 0.008155036717653275,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 136,
+    "text": ",",
+    "leading_space": false,
+    "line": 2,
+    "actual": {
+      "token_id": 11,
+      "probability": 0.2865968942642212,
+      "rank": 2
+    },
+    "candidates": [
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.40592318773269653,
+        "rank": 1
+      },
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.2865968942642212,
+        "rank": 2
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.03189646825194359,
+        "rank": 3
+      },
+      {
+        "text": "—",
+        "token_id": 960,
+        "probability": 0.028688661754131317,
+        "rank": 4
+      },
+      {
+        "text": ";",
+        "token_id": 26,
+        "probability": 0.02022918127477169,
+        "rank": 5
+      },
+      {
+        "text": "by",
+        "token_id": 416,
+        "probability": 0.01949022151529789,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 137,
+    "text": "but",
+    "leading_space": true,
+    "line": 2,
+    "actual": {
+      "token_id": 475,
+      "probability": 0.2700187563896179,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "but",
+        "token_id": 475,
+        "probability": 0.2700187563896179,
+        "rank": 1
+      },
+      {
+        "text": "or",
+        "token_id": 393,
+        "probability": 0.09776213765144348,
+        "rank": 2
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.0905556008219719,
+        "rank": 3
+      },
+      {
+        "text": "that",
+        "token_id": 326,
+        "probability": 0.03643682226538658,
+        "rank": 4
+      },
+      {
+        "text": "nor",
+        "token_id": 4249,
+        "probability": 0.030389221385121346,
+        "rank": 5
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.02429967187345028,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 138,
+    "text": "you",
+    "leading_space": true,
+    "line": 2,
+    "actual": {
+      "token_id": 345,
+      "probability": 0.004317350219935179,
+      "rank": 32
+    },
+    "candidates": [
+      {
+        "text": "is",
+        "token_id": 318,
+        "probability": 0.05672011896967888,
+        "rank": 1
+      },
+      {
+        "text": "only",
+        "token_id": 691,
+        "probability": 0.05054042488336563,
+        "rank": 2
+      },
+      {
+        "text": "heard",
+        "token_id": 2982,
+        "probability": 0.047598063945770264,
+        "rank": 3
+      },
+      {
+        "text": "it",
+        "token_id": 340,
+        "probability": 0.03181130811572075,
+        "rank": 4
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.028947293758392334,
+        "rank": 5
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.025517288595438004,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 139,
+    "text": "are",
+    "leading_space": true,
+    "line": 2,
+    "actual": {
+      "token_id": 389,
+      "probability": 0.05501115694642067,
+      "rank": 5
+    },
+    "candidates": [
+      {
+        "text": "hear",
+        "token_id": 3285,
+        "probability": 0.11426351964473724,
+        "rank": 1
+      },
+      {
+        "text": "can",
+        "token_id": 460,
+        "probability": 0.06796904653310776,
+        "rank": 2
+      },
+      {
+        "text": "know",
+        "token_id": 760,
+        "probability": 0.06509874761104584,
+        "rank": 3
+      },
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.06186828389763832,
+        "rank": 4
+      },
+      {
+        "text": "are",
+        "token_id": 389,
+        "probability": 0.05501115694642067,
+        "rank": 5
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.03592702001333237,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 140,
+    "text": "the",
+    "leading_space": true,
+    "line": 2,
+    "actual": {
+      "token_id": 262,
+      "probability": 0.02359001338481903,
+      "rank": 5
+    },
+    "candidates": [
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.10809213668107986,
+        "rank": 1
+      },
+      {
+        "text": "there",
+        "token_id": 612,
+        "probability": 0.052701305598020554,
+        "rank": 2
+      },
+      {
+        "text": "not",
+        "token_id": 407,
+        "probability": 0.04403896629810333,
+        "rank": 3
+      },
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.03833169490098953,
+        "rank": 4
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.02359001338481903,
+        "rank": 5
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.022858882322907448,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 141,
+    "text": "music",
+    "leading_space": true,
+    "line": 2,
+    "actual": {
+      "token_id": 2647,
+      "probability": 0.0073223477229475975,
+      "rank": 13
+    },
+    "candidates": [
+      {
+        "text": "one",
+        "token_id": 530,
+        "probability": 0.05669509619474411,
+        "rank": 1
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.04745766147971153,
+        "rank": 2
+      },
+      {
+        "text": "moment",
+        "token_id": 2589,
+        "probability": 0.047182876616716385,
+        "rank": 3
+      },
+      {
+        "text": "only",
+        "token_id": 691,
+        "probability": 0.039999160915613174,
+        "rank": 4
+      },
+      {
+        "text": "light",
+        "token_id": 1657,
+        "probability": 0.020059071481227875,
+        "rank": 5
+      },
+      {
+        "text": "thing",
+        "token_id": 1517,
+        "probability": 0.017866872251033783,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 143,
+    "text": "While",
+    "leading_space": false,
+    "line": 3,
+    "actual": {
+      "token_id": 3633,
+      "probability": 0.0017237025313079357,
+      "rank": 79
+    },
+    "candidates": [
+      {
+        "text": "And",
+        "token_id": 1870,
+        "probability": 0.13419947028160095,
+        "rank": 1
+      },
+      {
+        "text": "Of",
+        "token_id": 5189,
+        "probability": 0.07346487045288086,
+        "rank": 2
+      },
+      {
+        "text": "In",
+        "token_id": 818,
+        "probability": 0.05378927290439606,
+        "rank": 3
+      },
+      {
+        "text": "To",
+        "token_id": 2514,
+        "probability": 0.041217051446437836,
+        "rank": 4
+      },
+      {
+        "text": "That",
+        "token_id": 2504,
+        "probability": 0.036898836493492126,
+        "rank": 5
+      },
+      {
+        "text": "The",
+        "token_id": 464,
+        "probability": 0.028179194778203964,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 144,
+    "text": "the",
+    "leading_space": true,
+    "line": 3,
+    "actual": {
+      "token_id": 262,
+      "probability": 0.1530773937702179,
+      "rank": 2
+    },
+    "candidates": [
+      {
+        "text": "you",
+        "token_id": 345,
+        "probability": 0.21494784951210022,
+        "rank": 1
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.1530773937702179,
+        "rank": 2
+      },
+      {
+        "text": "it",
+        "token_id": 340,
+        "probability": 0.07108630985021591,
+        "rank": 3
+      },
+      {
+        "text": "I",
+        "token_id": 314,
+        "probability": 0.049007076770067215,
+        "rank": 4
+      },
+      {
+        "text": "we",
+        "token_id": 356,
+        "probability": 0.04195200651884079,
+        "rank": 5
+      },
+      {
+        "text": "your",
+        "token_id": 534,
+        "probability": 0.035886600613594055,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 145,
+    "text": "music",
+    "leading_space": true,
+    "line": 3,
+    "actual": {
+      "token_id": 2647,
+      "probability": 0.026080435141921043,
+      "rank": 2
+    },
+    "candidates": [
+      {
+        "text": "world",
+        "token_id": 995,
+        "probability": 0.027522297576069832,
+        "rank": 1
+      },
+      {
+        "text": "music",
+        "token_id": 2647,
+        "probability": 0.026080435141921043,
+        "rank": 2
+      },
+      {
+        "text": "sun",
+        "token_id": 4252,
+        "probability": 0.024664171040058136,
+        "rank": 3
+      },
+      {
+        "text": "silence",
+        "token_id": 9550,
+        "probability": 0.016001369804143906,
+        "rank": 4
+      },
+      {
+        "text": "moon",
+        "token_id": 8824,
+        "probability": 0.013715822249650955,
+        "rank": 5
+      },
+      {
+        "text": "moment",
+        "token_id": 2589,
+        "probability": 0.013460543006658554,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 146,
+    "text": "lasts",
+    "leading_space": true,
+    "line": 3,
+    "actual": {
+      "token_id": 20374,
+      "probability": 0.002915392629802227,
+      "rank": 44
+    },
+    "candidates": [
+      {
+        "text": "is",
+        "token_id": 318,
+        "probability": 0.23402036726474762,
+        "rank": 1
+      },
+      {
+        "text": "of",
+        "token_id": 286,
+        "probability": 0.04148644208908081,
+        "rank": 2
+      },
+      {
+        "text": "fades",
+        "token_id": 41381,
+        "probability": 0.020951587706804276,
+        "rank": 3
+      },
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.01830618642270565,
+        "rank": 4
+      },
+      {
+        "text": "has",
+        "token_id": 468,
+        "probability": 0.015292051248252392,
+        "rank": 5
+      },
+      {
+        "text": "plays",
+        "token_id": 5341,
+        "probability": 0.01469356194138527,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 147,
+    "text": ".",
+    "leading_space": false,
+    "line": 3,
+    "actual": {
+      "token_id": 13,
+      "probability": 0.2986368238925934,
+      "rank": 2
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.3793094754219055,
+        "rank": 1
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.2986368238925934,
+        "rank": 2
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.035670991986989975,
+        "rank": 3
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.028168577700853348,
+        "rank": 4
+      },
+      {
+        "text": "—",
+        "token_id": 960,
+        "probability": 0.020964674651622772,
+        "rank": 5
+      },
+      {
+        "text": ";",
+        "token_id": 26,
+        "probability": 0.018466975539922714,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 148,
+    "text": "These",
+    "leading_space": true,
+    "line": 3,
+    "actual": {
+      "token_id": 2312,
+      "probability": 0.0013087298721075058,
+      "rank": 59
+    },
+    "candidates": [
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.32997244596481323,
+        "rank": 1
+      },
+      {
+        "text": "And",
+        "token_id": 843,
+        "probability": 0.09116632491350174,
+        "rank": 2
+      },
+      {
+        "text": "~",
+        "token_id": 50256,
+        "probability": 0.056842099875211716,
+        "rank": 3
+      },
+      {
+        "text": "The",
+        "token_id": 383,
+        "probability": 0.04458342492580414,
+        "rank": 4
+      },
+      {
+        "text": "For",
+        "token_id": 1114,
+        "probability": 0.033483441919088364,
+        "rank": 5
+      },
+      {
+        "text": "But",
+        "token_id": 887,
+        "probability": 0.027763327583670616,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 149,
+    "text": "are",
+    "leading_space": true,
+    "line": 3,
+    "actual": {
+      "token_id": 389,
+      "probability": 0.4150415062904358,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "are",
+        "token_id": 389,
+        "probability": 0.4150415062904358,
+        "rank": 1
+      },
+      {
+        "text": "moments",
+        "token_id": 7188,
+        "probability": 0.03617721423506737,
+        "rank": 2
+      },
+      {
+        "text": "days",
+        "token_id": 1528,
+        "probability": 0.034779444336891174,
+        "rank": 3
+      },
+      {
+        "text": "things",
+        "token_id": 1243,
+        "probability": 0.03132675215601921,
+        "rank": 4
+      },
+      {
+        "text": "words",
+        "token_id": 2456,
+        "probability": 0.024920307099819183,
+        "rank": 5
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.02257276512682438,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 150,
+    "text": "only",
+    "leading_space": true,
+    "line": 3,
+    "actual": {
+      "token_id": 691,
+      "probability": 0.009369774721562862,
+      "rank": 11
+    },
+    "candidates": [
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.4240206480026245,
+        "rank": 1
+      },
+      {
+        "text": "all",
+        "token_id": 477,
+        "probability": 0.038309212774038315,
+        "rank": 2
+      },
+      {
+        "text": "our",
+        "token_id": 674,
+        "probability": 0.03654925525188446,
+        "rank": 3
+      },
+      {
+        "text": "not",
+        "token_id": 407,
+        "probability": 0.02901507169008255,
+        "rank": 4
+      },
+      {
+        "text": "things",
+        "token_id": 1243,
+        "probability": 0.014724189415574074,
+        "rank": 5
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.012037444859743118,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 151,
+    "text": "hints",
+    "leading_space": true,
+    "line": 3,
+    "actual": {
+      "token_id": 20269,
+      "probability": 0.0011824799003079534,
+      "rank": 59
+    },
+    "candidates": [
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.3585484027862549,
+        "rank": 1
+      },
+      {
+        "text": "moments",
+        "token_id": 7188,
+        "probability": 0.0645495131611824,
+        "rank": 2
+      },
+      {
+        "text": "a",
+        "token_id": 257,
+        "probability": 0.0508931502699852,
+        "rank": 3
+      },
+      {
+        "text": "two",
+        "token_id": 734,
+        "probability": 0.04261761158704758,
+        "rank": 4
+      },
+      {
+        "text": "words",
+        "token_id": 2456,
+        "probability": 0.031819943338632584,
+        "rank": 5
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.019951514899730682,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 152,
+    "text": "and",
+    "leading_space": true,
+    "line": 3,
+    "actual": {
+      "token_id": 290,
+      "probability": 0.021504150703549385,
+      "rank": 9
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.21354952454566956,
+        "rank": 1
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.166955828666687,
+        "rank": 2
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.15318624675273895,
+        "rank": 3
+      },
+      {
+        "text": "of",
+        "token_id": 286,
+        "probability": 0.13868767023086548,
+        "rank": 4
+      },
+      {
+        "text": "at",
+        "token_id": 379,
+        "probability": 0.04947768524289131,
+        "rank": 5
+      },
+      {
+        "text": "—",
+        "token_id": 960,
+        "probability": 0.04024049639701843,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 153,
+    "text": "guesses",
+    "leading_space": true,
+    "line": 3,
+    "actual": {
+      "token_id": 44774,
+      "probability": 0.007956642657518387,
+      "rank": 12
+    },
+    "candidates": [
+      {
+        "text": "hints",
+        "token_id": 20269,
+        "probability": 0.0787767767906189,
+        "rank": 1
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.07068552076816559,
+        "rank": 2
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.020974839106202126,
+        "rank": 3
+      },
+      {
+        "text": "clues",
+        "token_id": 20195,
+        "probability": 0.020305581390857697,
+        "rank": 4
+      },
+      {
+        "text": "not",
+        "token_id": 407,
+        "probability": 0.018854623660445213,
+        "rank": 5
+      },
+      {
+        "text": "impressions",
+        "token_id": 25885,
+        "probability": 0.014833343215286732,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 154,
+    "text": ",",
+    "leading_space": false,
+    "line": 3,
+    "actual": {
+      "token_id": 11,
+      "probability": 0.2490103393793106,
+      "rank": 2
+    },
+    "candidates": [
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.2569682002067566,
+        "rank": 1
+      },
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.2490103393793106,
+        "rank": 2
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.2310488373041153,
+        "rank": 3
+      },
+      {
+        "text": "—",
+        "token_id": 960,
+        "probability": 0.03154945746064186,
+        "rank": 4
+      },
+      {
+        "text": ";",
+        "token_id": 26,
+        "probability": 0.02022860012948513,
+        "rank": 5
+      },
+      {
+        "text": "at",
+        "token_id": 379,
+        "probability": 0.01959981955587864,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 156,
+    "text": "H",
+    "leading_space": false,
+    "line": 4,
+    "actual": {
+      "token_id": 39,
+      "probability": 0.0020943505223840475,
+      "rank": 68
+    },
+    "candidates": [
+      {
+        "text": "And",
+        "token_id": 1870,
+        "probability": 0.13516974449157715,
+        "rank": 1
+      },
+      {
+        "text": "But",
+        "token_id": 1537,
+        "probability": 0.10933984816074371,
+        "rank": 2
+      },
+      {
+        "text": "The",
+        "token_id": 464,
+        "probability": 0.052835188806056976,
+        "rank": 3
+      },
+      {
+        "text": "That",
+        "token_id": 2504,
+        "probability": 0.022795934230089188,
+        "rank": 4
+      },
+      {
+        "text": "For",
+        "token_id": 1890,
+        "probability": 0.021465014666318893,
+        "rank": 5
+      },
+      {
+        "text": "As",
+        "token_id": 1722,
+        "probability": 0.020648768171668053,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 157,
+    "text": "ints",
+    "leading_space": false,
+    "line": 4,
+    "actual": {
+      "token_id": 29503,
+      "probability": 0.04019816964864731,
+      "rank": 5
+    },
+    "candidates": [
+      {
+        "text": "ence",
+        "token_id": 594,
+        "probability": 0.17695917189121246,
+        "rank": 1
+      },
+      {
+        "text": "app",
+        "token_id": 1324,
+        "probability": 0.06480701267719269,
+        "rank": 2
+      },
+      {
+        "text": "int",
+        "token_id": 600,
+        "probability": 0.04779622331261635,
+        "rank": 3
+      },
+      {
+        "text": "ands",
+        "token_id": 1746,
+        "probability": 0.04631747305393219,
+        "rank": 4
+      },
+      {
+        "text": "ints",
+        "token_id": 29503,
+        "probability": 0.04019816964864731,
+        "rank": 5
+      },
+      {
+        "text": "im",
+        "token_id": 320,
+        "probability": 0.03374304994940758,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 158,
+    "text": "followed",
+    "leading_space": true,
+    "line": 4,
+    "actual": {
+      "token_id": 3940,
+      "probability": 7.543498213635758e-05,
+      "rank": 277
+    },
+    "candidates": [
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.5085354447364807,
+        "rank": 1
+      },
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.11271549016237259,
+        "rank": 2
+      },
+      {
+        "text": "of",
+        "token_id": 286,
+        "probability": 0.07587441802024841,
+        "rank": 3
+      },
+      {
+        "text": "that",
+        "token_id": 326,
+        "probability": 0.06616874784231186,
+        "rank": 4
+      },
+      {
+        "text": "for",
+        "token_id": 329,
+        "probability": 0.013598059304058552,
+        "rank": 5
+      },
+      {
+        "text": "or",
+        "token_id": 393,
+        "probability": 0.011269253678619862,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 159,
+    "text": "by",
+    "leading_space": true,
+    "line": 4,
+    "actual": {
+      "token_id": 416,
+      "probability": 0.8026686310768127,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "by",
+        "token_id": 416,
+        "probability": 0.8026686310768127,
+        "rank": 1
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.023861343041062355,
+        "rank": 2
+      },
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.0208838302642107,
+        "rank": 3
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.01126821618527174,
+        "rank": 4
+      },
+      {
+        "text": "only",
+        "token_id": 691,
+        "probability": 0.010971001349389553,
+        "rank": 5
+      },
+      {
+        "text": "on",
+        "token_id": 319,
+        "probability": 0.006040968466550112,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 160,
+    "text": "guesses",
+    "leading_space": true,
+    "line": 4,
+    "actual": {
+      "token_id": 44774,
+      "probability": 0.05534564331173897,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "guesses",
+        "token_id": 44774,
+        "probability": 0.05534564331173897,
+        "rank": 1
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.05110762268304825,
+        "rank": 2
+      },
+      {
+        "text": "a",
+        "token_id": 257,
+        "probability": 0.050164736807346344,
+        "rank": 3
+      },
+      {
+        "text": "answers",
+        "token_id": 7429,
+        "probability": 0.022217560559511185,
+        "rank": 4
+      },
+      {
+        "text": "more",
+        "token_id": 517,
+        "probability": 0.019897999241948128,
+        "rank": 5
+      },
+      {
+        "text": "hints",
+        "token_id": 20269,
+        "probability": 0.014357107691466808,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 161,
+    "text": ";",
+    "leading_space": false,
+    "line": 4,
+    "actual": {
+      "token_id": 26,
+      "probability": 0.013132992200553417,
+      "rank": 7
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.2910597622394562,
+        "rank": 1
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.14890864491462708,
+        "rank": 2
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.1414213925600052,
+        "rank": 3
+      },
+      {
+        "text": "that",
+        "token_id": 326,
+        "probability": 0.03472975641489029,
+        "rank": 4
+      },
+      {
+        "text": "followed",
+        "token_id": 3940,
+        "probability": 0.02278641238808632,
+        "rank": 5
+      },
+      {
+        "text": "of",
+        "token_id": 286,
+        "probability": 0.021631920710206032,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 162,
+    "text": "and",
+    "leading_space": true,
+    "line": 4,
+    "actual": {
+      "token_id": 290,
+      "probability": 0.06459628790616989,
+      "rank": 3
+    },
+    "candidates": [
+      {
+        "text": "guesses",
+        "token_id": 44774,
+        "probability": 0.08226124197244644,
+        "rank": 1
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.07472534477710724,
+        "rank": 2
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.06459628790616989,
+        "rank": 3
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.06076350063085556,
+        "rank": 4
+      },
+      {
+        "text": "but",
+        "token_id": 475,
+        "probability": 0.059291474521160126,
+        "rank": 5
+      },
+      {
+        "text": "they",
+        "token_id": 484,
+        "probability": 0.04005603492259979,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 163,
+    "text": "the",
+    "leading_space": true,
+    "line": 4,
+    "actual": {
+      "token_id": 262,
+      "probability": 0.09297783672809601,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.09297783672809601,
+        "rank": 1
+      },
+      {
+        "text": "they",
+        "token_id": 484,
+        "probability": 0.038540832698345184,
+        "rank": 2
+      },
+      {
+        "text": "these",
+        "token_id": 777,
+        "probability": 0.034041985869407654,
+        "rank": 3
+      },
+      {
+        "text": "so",
+        "token_id": 523,
+        "probability": 0.03207756578922272,
+        "rank": 4
+      },
+      {
+        "text": "then",
+        "token_id": 788,
+        "probability": 0.03175269067287445,
+        "rank": 5
+      },
+      {
+        "text": "we",
+        "token_id": 356,
+        "probability": 0.029345327988266945,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 164,
+    "text": "rest",
+    "leading_space": true,
+    "line": 4,
+    "actual": {
+      "token_id": 1334,
+      "probability": 0.004740077070891857,
+      "rank": 21
+    },
+    "candidates": [
+      {
+        "text": "music",
+        "token_id": 2647,
+        "probability": 0.03022812306880951,
+        "rank": 1
+      },
+      {
+        "text": "guesses",
+        "token_id": 44774,
+        "probability": 0.026576532050967216,
+        "rank": 2
+      },
+      {
+        "text": "more",
+        "token_id": 517,
+        "probability": 0.026404187083244324,
+        "rank": 3
+      },
+      {
+        "text": "guess",
+        "token_id": 4724,
+        "probability": 0.015754802152514458,
+        "rank": 4
+      },
+      {
+        "text": "only",
+        "token_id": 691,
+        "probability": 0.015644248574972153,
+        "rank": 5
+      },
+      {
+        "text": "answer",
+        "token_id": 3280,
+        "probability": 0.014523598365485668,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 166,
+    "text": "Is",
+    "leading_space": false,
+    "line": 5,
+    "actual": {
+      "token_id": 3792,
+      "probability": 0.017652880400419235,
+      "rank": 7
+    },
+    "candidates": [
+      {
+        "text": "Of",
+        "token_id": 5189,
+        "probability": 0.048551324754953384,
+        "rank": 1
+      },
+      {
+        "text": "In",
+        "token_id": 818,
+        "probability": 0.04297357797622681,
+        "rank": 2
+      },
+      {
+        "text": "The",
+        "token_id": 464,
+        "probability": 0.03719723969697952,
+        "rank": 3
+      },
+      {
+        "text": "H",
+        "token_id": 39,
+        "probability": 0.03007524646818638,
+        "rank": 4
+      },
+      {
+        "text": "Are",
+        "token_id": 8491,
+        "probability": 0.02179889567196369,
+        "rank": 5
+      },
+      {
+        "text": "And",
+        "token_id": 1870,
+        "probability": 0.021056843921542168,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 167,
+    "text": "prayer",
+    "leading_space": true,
+    "line": 5,
+    "actual": {
+      "token_id": 11443,
+      "probability": 5.1885072025470436e-05,
+      "rank": 1427
+    },
+    "candidates": [
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.10052128881216049,
+        "rank": 1
+      },
+      {
+        "text": "a",
+        "token_id": 257,
+        "probability": 0.06734837591648102,
+        "rank": 2
+      },
+      {
+        "text": "just",
+        "token_id": 655,
+        "probability": 0.057638704776763916,
+        "rank": 3
+      },
+      {
+        "text": "what",
+        "token_id": 644,
+        "probability": 0.022302504628896713,
+        "rank": 4
+      },
+      {
+        "text": "not",
+        "token_id": 407,
+        "probability": 0.021004319190979004,
+        "rank": 5
+      },
+      {
+        "text": "only",
+        "token_id": 691,
+        "probability": 0.020388901233673096,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 168,
+    "text": ",",
+    "leading_space": false,
+    "line": 5,
+    "actual": {
+      "token_id": 11,
+      "probability": 0.3277435600757599,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.3277435600757599,
+        "rank": 1
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.16466674208641052,
+        "rank": 2
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.0961945503950119,
+        "rank": 3
+      },
+      {
+        "text": "for",
+        "token_id": 329,
+        "probability": 0.027979666367173195,
+        "rank": 4
+      },
+      {
+        "text": "or",
+        "token_id": 393,
+        "probability": 0.02048909105360508,
+        "rank": 5
+      },
+      {
+        "text": "ful",
+        "token_id": 913,
+        "probability": 0.01907145045697689,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 169,
+    "text": "observ",
+    "leading_space": true,
+    "line": 5,
+    "actual": {
+      "token_id": 3799,
+      "probability": 5.745524322264828e-05,
+      "rank": 1846
+    },
+    "candidates": [
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.06700088083744049,
+        "rank": 1
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.05977754667401314,
+        "rank": 2
+      },
+      {
+        "text": "a",
+        "token_id": 257,
+        "probability": 0.030538314953446388,
+        "rank": 3
+      },
+      {
+        "text": "prayer",
+        "token_id": 11443,
+        "probability": 0.02666376903653145,
+        "rank": 4
+      },
+      {
+        "text": "or",
+        "token_id": 393,
+        "probability": 0.021914955228567123,
+        "rank": 5
+      },
+      {
+        "text": "but",
+        "token_id": 475,
+        "probability": 0.021594565361738205,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 170,
+    "text": "ance",
+    "leading_space": false,
+    "line": 5,
+    "actual": {
+      "token_id": 590,
+      "probability": 0.95527184009552,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "ance",
+        "token_id": 590,
+        "probability": 0.95527184009552,
+        "rank": 1
+      },
+      {
+        "text": "ances",
+        "token_id": 1817,
+        "probability": 0.03668295964598656,
+        "rank": 2
+      },
+      {
+        "text": "ant",
+        "token_id": 415,
+        "probability": 0.005121580790728331,
+        "rank": 3
+      },
+      {
+        "text": "ancy",
+        "token_id": 3883,
+        "probability": 0.0006587597890757024,
+        "rank": 4
+      },
+      {
+        "text": "ation",
+        "token_id": 341,
+        "probability": 0.0004753374378196895,
+        "rank": 5
+      },
+      {
+        "text": "atory",
+        "token_id": 2870,
+        "probability": 0.0004316232807468623,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 171,
+    "text": ",",
+    "leading_space": false,
+    "line": 5,
+    "actual": {
+      "token_id": 11,
+      "probability": 0.7796995639801025,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.7796995639801025,
+        "rank": 1
+      },
+      {
+        "text": "of",
+        "token_id": 286,
+        "probability": 0.08491041511297226,
+        "rank": 2
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.061411283910274506,
+        "rank": 3
+      },
+      {
+        "text": "or",
+        "token_id": 393,
+        "probability": 0.009165394119918346,
+        "rank": 4
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.007064712233841419,
+        "rank": 5
+      },
+      {
+        "text": "—",
+        "token_id": 960,
+        "probability": 0.005032529588788748,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 172,
+    "text": "discipline",
+    "leading_space": true,
+    "line": 5,
+    "actual": {
+      "token_id": 12883,
+      "probability": 0.0012264606775715947,
+      "rank": 78
+    },
+    "candidates": [
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.17752525210380554,
+        "rank": 1
+      },
+      {
+        "text": "or",
+        "token_id": 393,
+        "probability": 0.03210741654038429,
+        "rank": 2
+      },
+      {
+        "text": "prayer",
+        "token_id": 11443,
+        "probability": 0.028249409049749374,
+        "rank": 3
+      },
+      {
+        "text": "reflection",
+        "token_id": 14580,
+        "probability": 0.022226672619581223,
+        "rank": 4
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.020966926589608192,
+        "rank": 5
+      },
+      {
+        "text": "contemplation",
+        "token_id": 50152,
+        "probability": 0.013623001985251904,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 173,
+    "text": ",",
+    "leading_space": false,
+    "line": 5,
+    "actual": {
+      "token_id": 11,
+      "probability": 0.7511023283004761,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.7511023283004761,
+        "rank": 1
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.06883978843688965,
+        "rank": 2
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.04615474119782448,
+        "rank": 3
+      },
+      {
+        "text": "—",
+        "token_id": 960,
+        "probability": 0.026743002235889435,
+        "rank": 4
+      },
+      {
+        "text": ";",
+        "token_id": 26,
+        "probability": 0.018304996192455292,
+        "rank": 5
+      },
+      {
+        "text": "of",
+        "token_id": 286,
+        "probability": 0.010247345082461834,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 174,
+    "text": "thought",
+    "leading_space": true,
+    "line": 5,
+    "actual": {
+      "token_id": 1807,
+      "probability": 0.0016978858038783073,
+      "rank": 53
+    },
+    "candidates": [
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.1498357653617859,
+        "rank": 1
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.0510789155960083,
+        "rank": 2
+      },
+      {
+        "text": "or",
+        "token_id": 393,
+        "probability": 0.02409513294696808,
+        "rank": 3
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.016450723633170128,
+        "rank": 4
+      },
+      {
+        "text": "discipline",
+        "token_id": 12883,
+        "probability": 0.013596909120678902,
+        "rank": 5
+      },
+      {
+        "text": "a",
+        "token_id": 257,
+        "probability": 0.01285252720117569,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 175,
+    "text": "and",
+    "leading_space": true,
+    "line": 5,
+    "actual": {
+      "token_id": 290,
+      "probability": 0.03753315284848213,
+      "rank": 5
+    },
+    "candidates": [
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.4046863913536072,
+        "rank": 1
+      },
+      {
+        "text": "fulness",
+        "token_id": 15538,
+        "probability": 0.2433318942785263,
+        "rank": 2
+      },
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.09381477534770966,
+        "rank": 3
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.06746606528759003,
+        "rank": 4
+      },
+      {
+        "text": "and",
+        "token_id": 290,
+        "probability": 0.03753315284848213,
+        "rank": 5
+      },
+      {
+        "text": ";",
+        "token_id": 26,
+        "probability": 0.01558749657124281,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 176,
+    "text": "action",
+    "leading_space": true,
+    "line": 5,
+    "actual": {
+      "token_id": 2223,
+      "probability": 0.049788136035203934,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": "action",
+        "token_id": 2223,
+        "probability": 0.049788136035203934,
+        "rank": 1
+      },
+      {
+        "text": "prayer",
+        "token_id": 11443,
+        "probability": 0.03566432744264603,
+        "rank": 2
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.02799781784415245,
+        "rank": 3
+      },
+      {
+        "text": "thought",
+        "token_id": 1807,
+        "probability": 0.027230439707636833,
+        "rank": 4
+      },
+      {
+        "text": "the",
+        "token_id": 262,
+        "probability": 0.02598438411951065,
+        "rank": 5
+      },
+      {
+        "text": "reflection",
+        "token_id": 14580,
+        "probability": 0.022843025624752045,
+        "rank": 6
+      }
+    ]
+  },
+  {
+    "token_index": 177,
+    "text": ".",
+    "leading_space": false,
+    "line": 5,
+    "actual": {
+      "token_id": 13,
+      "probability": 0.38176313042640686,
+      "rank": 1
+    },
+    "candidates": [
+      {
+        "text": ".",
+        "token_id": 13,
+        "probability": 0.38176313042640686,
+        "rank": 1
+      },
+      {
+        "text": ",",
+        "token_id": 11,
+        "probability": 0.24677833914756775,
+        "rank": 2
+      },
+      {
+        "text": "/",
+        "token_id": 198,
+        "probability": 0.17373526096343994,
+        "rank": 3
+      },
+      {
+        "text": "—",
+        "token_id": 960,
+        "probability": 0.04668677598237991,
+        "rank": 4
+      },
+      {
+        "text": ";",
+        "token_id": 26,
+        "probability": 0.02150915190577507,
+        "rank": 5
+      },
+      {
+        "text": "in",
+        "token_id": 287,
+        "probability": 0.0074196248315274715,
+        "rank": 6
+      }
+    ]
+  }
+]

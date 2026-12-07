@@ -1,0 +1,1538 @@
+{
+  "swatch": "cloud-of-unknowing",
+  "title": "The cloud of unknowing",
+  "source_text": "The wild thyme unseen, or the winter lightning\nOr the waterfall, or music heard so deeply\nThat it is not heard at all, but you are the music\nWhile the music lasts. These are only hints and guesses,\nHints followed by guesses; and the rest\nIs prayer, observance, discipline, thought and action.",
+  "params": {
+    "font": "hershey-roman",
+    "size_actual_pt": 13.0,
+    "alt_sizes_pt": [
+      9.0,
+      7.0
+    ],
+    "n_alternatives": 2,
+    "opacity": "probability-scaled",
+    "cropped_lines": [
+      0,
+      3
+    ],
+    "refit_scale": 0.8123,
+    "small_format_variant": "detail"
+  },
+  "page": {
+    "width_mm": 100.0,
+    "height_mm": 100.0,
+    "margin_mm": 7.0
+  },
+  "elements": [
+    {
+      "type": "text",
+      "content": "The",
+      "x_mm": 10.102834294758328,
+      "y_mm": 34.74199189198894,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.10497234761714935,
+        "rank": 2
+      }
+    },
+    {
+      "type": "text",
+      "content": "And",
+      "x_mm": 10.102834294758328,
+      "y_mm": 30.193241258012527,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4862,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.12193135172128677
+      }
+    },
+    {
+      "type": "text",
+      "content": "A",
+      "x_mm": 10.102834294758328,
+      "y_mm": 26.456767522960476,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2867,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.0450274758040905
+      }
+    },
+    {
+      "type": "text",
+      "content": "wild",
+      "x_mm": 17.914096503467377,
+      "y_mm": 34.74199189198894,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.00030753834289498627,
+        "rank": 504
+      }
+    },
+    {
+      "type": "text",
+      "content": "moment",
+      "x_mm": 17.914096503467377,
+      "y_mm": 30.193241258012527,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4527,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.07840597629547119
+      }
+    },
+    {
+      "type": "text",
+      "content": "time",
+      "x_mm": 17.914096503467377,
+      "y_mm": 26.456767522960476,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.251,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.013826772570610046
+      }
+    },
+    {
+      "type": "text",
+      "content": "thy",
+      "x_mm": 25.376121951727438,
+      "y_mm": 34.74199189198894,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 7.46315490687266e-05,
+        "rank": 1583
+      }
+    },
+    {
+      "type": "text",
+      "content": ",",
+      "x_mm": 25.376121951727438,
+      "y_mm": 30.193241258012527,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4388,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.06344861537218094
+      }
+    },
+    {
+      "type": "text",
+      "content": "ness",
+      "x_mm": 25.376121951727438,
+      "y_mm": 26.456767522960476,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2991,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.060506440699100494
+      }
+    },
+    {
+      "type": "text",
+      "content": "me",
+      "x_mm": 30.265436598013284,
+      "y_mm": 34.74199189198894,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.7981907725334167,
+        "rank": 1
+      }
+    },
+    {
+      "type": "text",
+      "content": "ming",
+      "x_mm": 30.265436598013284,
+      "y_mm": 30.193241258012527,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.3709,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 2,
+        "probability": 0.014245281927287579
+      }
+    },
+    {
+      "type": "text",
+      "content": "mes",
+      "x_mm": 30.265436598013284,
+      "y_mm": 26.456767522960476,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2503,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.013443822041153908
+      }
+    },
+    {
+      "type": "text",
+      "content": "unseen",
+      "x_mm": 40.63776838334826,
+      "y_mm": 34.74199189198894,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.00015862105647101998,
+        "rank": 373
+      }
+    },
+    {
+      "type": "text",
+      "content": "of",
+      "x_mm": 40.63776838334826,
+      "y_mm": 30.193241258012527,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.5544,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.24395084381103516
+      }
+    },
+    {
+      "type": "text",
+      "content": ",",
+      "x_mm": 40.63776838334826,
+      "y_mm": 26.456767522960476,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.3724,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.20738856494426727
+      }
+    },
+    {
+      "type": "text",
+      "content": ",",
+      "x_mm": 46.69120556446406,
+      "y_mm": 34.74199189198894,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.38237398862838745,
+        "rank": 1
+      }
+    },
+    {
+      "type": "text",
+      "content": "in",
+      "x_mm": 46.69120556446406,
+      "y_mm": 30.193241258012527,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4672,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 2,
+        "probability": 0.09592902660369873
+      }
+    },
+    {
+      "type": "text",
+      "content": ".",
+      "x_mm": 46.69120556446406,
+      "y_mm": 26.456767522960476,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.3202,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.09306000918149948
+      }
+    },
+    {
+      "type": "text",
+      "content": "or",
+      "x_mm": 50.486245028009755,
+      "y_mm": 34.74199189198894,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.00935338158160448,
+        "rank": 7
+      }
+    },
+    {
+      "type": "text",
+      "content": "the",
+      "x_mm": 50.486245028009755,
+      "y_mm": 30.193241258012527,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.5942,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.3369273245334625
+      }
+    },
+    {
+      "type": "text",
+      "content": "/",
+      "x_mm": 50.486245028009755,
+      "y_mm": 26.456767522960476,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2924,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.0518304668366909
+      }
+    },
+    {
+      "type": "text",
+      "content": "the",
+      "x_mm": 56.72594181469835,
+      "y_mm": 34.74199189198894,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.41868364810943604,
+        "rank": 1
+      }
+    },
+    {
+      "type": "text",
+      "content": "in",
+      "x_mm": 56.72594181469835,
+      "y_mm": 30.193241258012527,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.398,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 2,
+        "probability": 0.029298894107341766
+      }
+    },
+    {
+      "type": "text",
+      "content": "a",
+      "x_mm": 56.72594181469835,
+      "y_mm": 26.456767522960476,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2604,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.02017802931368351
+      }
+    },
+    {
+      "type": "text",
+      "content": "winter",
+      "x_mm": 66.45800620587684,
+      "y_mm": 34.74199189198894,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.00024350816966034472,
+        "rank": 808
+      }
+    },
+    {
+      "type": "text",
+      "content": "wild",
+      "x_mm": 66.45800620587684,
+      "y_mm": 30.193241258012527,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.3712,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.014381520450115204
+      }
+    },
+    {
+      "type": "text",
+      "content": "dark",
+      "x_mm": 66.45800620587684,
+      "y_mm": 26.456767522960476,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2401,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.008099610917270184
+      }
+    },
+    {
+      "type": "text",
+      "content": "lightning",
+      "x_mm": 80.78835460963367,
+      "y_mm": 34.74199189198894,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.0006719978409819305,
+        "rank": 175
+      }
+    },
+    {
+      "type": "text",
+      "content": "'s",
+      "x_mm": 80.78835460963367,
+      "y_mm": 30.193241258012527,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4789,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.11151327192783356
+      }
+    },
+    {
+      "type": "text",
+      "content": "wind",
+      "x_mm": 80.78835460963367,
+      "y_mm": 26.456767522960476,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2891,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.047789316624403
+      }
+    },
+    {
+      "type": "text",
+      "content": "Or",
+      "x_mm": 9.05512401341136,
+      "y_mm": 54.23663746617356,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.020499488338828087,
+        "rank": 8
+      }
+    },
+    {
+      "type": "text",
+      "content": "And",
+      "x_mm": 9.05512401341136,
+      "y_mm": 49.68788683219716,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4478,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.07298733294010162
+      }
+    },
+    {
+      "type": "text",
+      "content": "In",
+      "x_mm": 9.05512401341136,
+      "y_mm": 45.95141309714511,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.3072,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.07206783443689346
+      }
+    },
+    {
+      "type": "text",
+      "content": "the",
+      "x_mm": 15.469439180324457,
+      "y_mm": 54.23663746617356,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.3778195381164551,
+        "rank": 1
+      }
+    },
+    {
+      "type": "text",
+      "content": "a",
+      "x_mm": 15.469439180324457,
+      "y_mm": 49.68788683219716,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4073,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 2,
+        "probability": 0.035807326436042786
+      }
+    },
+    {
+      "type": "text",
+      "content": ",",
+      "x_mm": 15.469439180324457,
+      "y_mm": 45.95141309714511,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2684,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.02656666561961174
+      }
+    },
+    {
+      "type": "text",
+      "content": "waterfall",
+      "x_mm": 27.29692413419689,
+      "y_mm": 54.23663746617356,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.0004461978387553245,
+        "rank": 355
+      }
+    },
+    {
+      "type": "text",
+      "content": "cold",
+      "x_mm": 27.29692413419689,
+      "y_mm": 49.68788683219716,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.3686,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.013249202631413937
+      }
+    },
+    {
+      "type": "text",
+      "content": "moon",
+      "x_mm": 27.29692413419689,
+      "y_mm": 45.95141309714511,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2485,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.01238333247601986
+      }
+    },
+    {
+      "type": "text",
+      "content": ",",
+      "x_mm": 34.63089610362566,
+      "y_mm": 54.23663746617356,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.15881887078285217,
+        "rank": 1
+      }
+    },
+    {
+      "type": "text",
+      "content": "of",
+      "x_mm": 34.63089610362566,
+      "y_mm": 49.68788683219716,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4388,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 2,
+        "probability": 0.06342636048793793
+      }
+    },
+    {
+      "type": "text",
+      "content": "in",
+      "x_mm": 34.63089610362566,
+      "y_mm": 45.95141309714511,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2908,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.049911417067050934
+      }
+    },
+    {
+      "type": "text",
+      "content": "or",
+      "x_mm": 38.42593556717134,
+      "y_mm": 54.23663746617356,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.35996025800704956,
+        "rank": 1
+      }
+    },
+    {
+      "type": "text",
+      "content": "the",
+      "x_mm": 38.42593556717134,
+      "y_mm": 49.68788683219716,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.544,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 2,
+        "probability": 0.2223459631204605
+      }
+    },
+    {
+      "type": "text",
+      "content": "and",
+      "x_mm": 38.42593556717134,
+      "y_mm": 45.95141309714511,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2732,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.03093087114393711
+      }
+    },
+    {
+      "type": "text",
+      "content": "music",
+      "x_mm": 47.05208355026135,
+      "y_mm": 54.23663746617356,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 6.760484393453225e-05,
+        "rank": 348
+      }
+    },
+    {
+      "type": "text",
+      "content": "the",
+      "x_mm": 47.05208355026135,
+      "y_mm": 49.68788683219716,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.7293,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.7804830074310303
+      }
+    },
+    {
+      "type": "text",
+      "content": "a",
+      "x_mm": 47.05208355026135,
+      "y_mm": 45.95141309714511,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2529,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.015023328363895416
+      }
+    },
+    {
+      "type": "text",
+      "content": "heard",
+      "x_mm": 58.70495012390928,
+      "y_mm": 54.23663746617356,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.005408712662756443,
+        "rank": 17
+      }
+    },
+    {
+      "type": "text",
+      "content": ",",
+      "x_mm": 58.70495012390928,
+      "y_mm": 49.68788683219716,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.5432,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.22064706683158875
+      }
+    },
+    {
+      "type": "text",
+      "content": "in",
+      "x_mm": 58.70495012390928,
+      "y_mm": 45.95141309714511,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2936,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.05338035151362419
+      }
+    },
+    {
+      "type": "text",
+      "content": "so",
+      "x_mm": 67.1564797267748,
+      "y_mm": 54.23663746617356,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.002464497461915016,
+        "rank": 45
+      }
+    },
+    {
+      "type": "text",
+      "content": ",",
+      "x_mm": 67.1564797267748,
+      "y_mm": 49.68788683219716,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.5228,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.1817086935043335
+      }
+    },
+    {
+      "type": "text",
+      "content": "in",
+      "x_mm": 67.1564797267748,
+      "y_mm": 45.95141309714511,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.3329,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.11631407588720322
+      }
+    },
+    {
+      "type": "text",
+      "content": "deeply",
+      "x_mm": 76.36468897727983,
+      "y_mm": 54.23663746617356,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.001027778023853898,
+        "rank": 95
+      }
+    },
+    {
+      "type": "text",
+      "content": "far",
+      "x_mm": 76.36468897727983,
+      "y_mm": 49.68788683219716,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.5373,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.20906592905521393
+      }
+    },
+    {
+      "type": "text",
+      "content": "long",
+      "x_mm": 76.36468897727983,
+      "y_mm": 45.95141309714511,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.3083,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.07370144128799438
+      }
+    },
+    {
+      "type": "text",
+      "content": "That",
+      "x_mm": 10.917720069139301,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.13796471059322357,
+        "rank": 1
+      }
+    },
+    {
+      "type": "text",
+      "content": "In",
+      "x_mm": 10.917720069139301,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4966,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 2,
+        "probability": 0.13749894499778748
+      }
+    },
+    {
+      "type": "text",
+      "content": "And",
+      "x_mm": 10.917720069139301,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.3184,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.08988157659769058
+      }
+    },
+    {
+      "type": "text",
+      "content": "it",
+      "x_mm": 17.506653616276893,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.13148190081119537,
+        "rank": 2
+      }
+    },
+    {
+      "type": "text",
+      "content": "we",
+      "x_mm": 17.506653616276893,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.5018,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.14582659304141998
+      }
+    },
+    {
+      "type": "text",
+      "content": "the",
+      "x_mm": 17.506653616276893,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.3189,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.0908229723572731
+      }
+    },
+    {
+      "type": "text",
+      "content": "is",
+      "x_mm": 21.534517586788564,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.07709527015686035,
+        "rank": 1
+      }
+    },
+    {
+      "type": "text",
+      "content": "'s",
+      "x_mm": 21.534517586788564,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.422,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 2,
+        "probability": 0.04768518730998039
+      }
+    },
+    {
+      "type": "text",
+      "content": "seems",
+      "x_mm": 21.534517586788564,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2718,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.029558921232819557
+      }
+    },
+    {
+      "type": "text",
+      "content": "not",
+      "x_mm": 27.250359232803685,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.03310565650463104,
+        "rank": 4
+      }
+    },
+    {
+      "type": "text",
+      "content": "hard",
+      "x_mm": 27.250359232803685,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4282,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.05316264554858208
+      }
+    },
+    {
+      "type": "text",
+      "content": "a",
+      "x_mm": 27.250359232803685,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2854,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.04351291060447693
+      }
+    },
+    {
+      "type": "text",
+      "content": "heard",
+      "x_mm": 36.51677461005019,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.023297613486647606,
+        "rank": 6
+      }
+    },
+    {
+      "type": "text",
+      "content": "possible",
+      "x_mm": 36.51677461005019,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4232,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.04870670661330223
+      }
+    },
+    {
+      "type": "text",
+      "content": "a",
+      "x_mm": 36.51677461005019,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2862,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.04442534223198891
+      }
+    },
+    {
+      "type": "text",
+      "content": "at",
+      "x_mm": 44.73547970594973,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.0552305169403553,
+        "rank": 6
+      }
+    },
+    {
+      "type": "text",
+      "content": ",",
+      "x_mm": 44.73547970594973,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4982,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.1400124728679657
+      }
+    },
+    {
+      "type": "text",
+      "content": "in",
+      "x_mm": 44.73547970594973,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.3104,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.07696674019098282
+      }
+    },
+    {
+      "type": "text",
+      "content": "all",
+      "x_mm": 49.927466211291375,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.8696984648704529,
+        "rank": 1
+      }
+    },
+    {
+      "type": "text",
+      "content": "the",
+      "x_mm": 49.927466211291375,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4011,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 2,
+        "probability": 0.031379252672195435
+      }
+    },
+    {
+      "type": "text",
+      "content": "home",
+      "x_mm": 49.927466211291375,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.25,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.013252884149551392
+      }
+    },
+    {
+      "type": "text",
+      "content": ",",
+      "x_mm": 51.67365001353631,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.2865968942642212,
+        "rank": 2
+      }
+    },
+    {
+      "type": "text",
+      "content": ".",
+      "x_mm": 51.67365001353631,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.6199,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.40592318773269653
+      }
+    },
+    {
+      "type": "text",
+      "content": "in",
+      "x_mm": 51.67365001353631,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2743,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.03189646825194359
+      }
+    },
+    {
+      "type": "text",
+      "content": "but",
+      "x_mm": 56.39998750494597,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.2700187563896179,
+        "rank": 1
+      }
+    },
+    {
+      "type": "text",
+      "content": "or",
+      "x_mm": 56.39998750494597,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4686,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 2,
+        "probability": 0.09776213765144348
+      }
+    },
+    {
+      "type": "text",
+      "content": "and",
+      "x_mm": 56.39998750494597,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.3188,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 3,
+        "probability": 0.0905556008219719
+      }
+    },
+    {
+      "type": "text",
+      "content": "you",
+      "x_mm": 63.86201295320602,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.004317350219935179,
+        "rank": 32
+      }
+    },
+    {
+      "type": "text",
+      "content": "is",
+      "x_mm": 63.86201295320602,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.432,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.05672011896967888
+      }
+    },
+    {
+      "type": "text",
+      "content": "only",
+      "x_mm": 63.86201295320602,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2913,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.05054042488336563
+      }
+    },
+    {
+      "type": "text",
+      "content": "are",
+      "x_mm": 71.3240384014661,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.05501115694642067,
+        "rank": 5
+      }
+    },
+    {
+      "type": "text",
+      "content": "hear",
+      "x_mm": 71.3240384014661,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4808,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.11426351964473724
+      }
+    },
+    {
+      "type": "text",
+      "content": "can",
+      "x_mm": 71.3240384014661,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.3044,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.06796904653310776
+      }
+    },
+    {
+      "type": "text",
+      "content": "the",
+      "x_mm": 78.49503321601867,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.02359001338481903,
+        "rank": 5
+      }
+    },
+    {
+      "type": "text",
+      "content": "/",
+      "x_mm": 78.49503321601867,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4764,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.10809213668107986
+      }
+    },
+    {
+      "type": "text",
+      "content": "there",
+      "x_mm": 78.49503321601867,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2931,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.052701305598020554
+      }
+    },
+    {
+      "type": "text",
+      "content": "music",
+      "x_mm": 88.05247922697265,
+      "y_mm": 73.73128304035819,
+      "size_pt": 10.559599686016675,
+      "opacity": 1.0,
+      "font": "hershey-roman",
+      "anchor": "center-baseline",
+      "annotation": {
+        "role": "actual",
+        "probability": 0.0073223477229475975,
+        "rank": 13
+      }
+    },
+    {
+      "type": "text",
+      "content": "one",
+      "x_mm": 88.05247922697265,
+      "y_mm": 69.18253240638178,
+      "size_pt": 7.3104920903192365,
+      "opacity": 0.4319,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 1,
+        "rank": 1,
+        "probability": 0.05669509619474411
+      }
+    },
+    {
+      "type": "text",
+      "content": "/",
+      "x_mm": 88.05247922697265,
+      "y_mm": 65.44605867132974,
+      "size_pt": 5.685938292470517,
+      "opacity": 0.2888,
+      "font": "hershey-roman",
+      "anchor": "center",
+      "annotation": {
+        "role": "alternative",
+        "above": 2,
+        "rank": 2,
+        "probability": 0.04745766147971153
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-06-22T21:06:31.085079+00:00",
+    "model": "gpt2-small",
+    "seed": 0,
+    "source": "dry_salvages_v.txt"
+  }
+}
