@@ -29,7 +29,7 @@ python scripts/make_cloud_of_unknowing.py --name dry_salvages_v-occupation --ref
 The first run downloads GPT-2 small.
 
 
-## Attribution
+## Author
 Gabrielle Benabdallah, 2026. 
 Developed with the help of AI coding tools.
 
